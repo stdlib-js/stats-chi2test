@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`7ab8e05`](https://github.com/stdlib-js/stdlib/commit/7ab8e05383ba1cd24bc68cd7776040b1c9cf3e3a) - **test:** migrate `stats/chi2test` to ULP-based assertions [(#15346)](https://github.com/stdlib-js/stdlib/pull/15346) _(by Athan Reines)_
 -   [`e88fed7`](https://github.com/stdlib-js/stdlib/commit/e88fed78fbf6aaf1043cb4489e3af510007b5dd0) - **bench:** refactor to use string interpolation in `@stdlib/stats` [(#11396)](https:-/github.com/stdlib-js/stdlib/pull/11396) _(by Karan Anand)_
 -   [`bd60a20`](https://github.com/stdlib-js/stdlib/commit/bd60a209ca4b0989663edbbc591bc7da80294827) - **build:** update R version to 4.2.0 in lint workflows [(#11262)](https://github.com/stdlib-js/stdlib/pull/11262) _(by Mara Averick)_
@@ -26,11 +37,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Mara Averick
+-   Uday Gund
 
 </section>
 
